@@ -1,0 +1,325 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#230815">
+<title>A minha perdição ❤️‍🔥</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: radial-gradient(circle at top, #741c40, #260918 65%, #10050c);
+    color: #fff;
+    font-family: Georgia, serif;
+    overflow-x: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px 18px;
+}
+
+.container {
+    width: 100%;
+    max-width: 430px;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+}
+
+.tag {
+    font-family: Arial, sans-serif;
+    letter-spacing: 4px;
+    font-size: 10px;
+    color: #ff9dbd;
+    margin-bottom: 25px;
+}
+
+.heart {
+    font-size: 65px;
+    animation: heartbeat 1.3s infinite;
+    filter: drop-shadow(0 0 15px #ff477e);
+}
+
+h1 {
+    color: #ffb0ca;
+    font-size: 36px;
+    margin: 20px 0;
+    line-height: 1.2;
+}
+
+p {
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    color: #ffe4ed;
+    line-height: 1.9;
+}
+
+.card {
+    background: #ffffff0d;
+    border: 1px solid #ff9dbd35;
+    border-radius: 25px;
+    padding: 27px 22px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 15px 50px #00000040;
+}
+
+button {
+    background: linear-gradient(135deg, #ff477e, #c91c59);
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 15px 24px;
+    font-size: 15px;
+    font-weight: bold;
+    margin-top: 24px;
+    cursor: pointer;
+    box-shadow: 0 5px 25px #ff477e55;
+    transition: .3s;
+}
+
+button:active {
+    transform: scale(.94);
+}
+
+.hidden {
+    display: none;
+}
+
+#message {
+    font-size: 19px;
+    color: #ffc0d4;
+    font-style: italic;
+    min-height: 95px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: .3s;
+}
+
+.small {
+    font-family: Arial, sans-serif;
+    color: #ff9dbd;
+    font-size: 11px;
+    margin-top: 20px;
+    letter-spacing: 2px;
+}
+
+.final {
+    margin-top: 25px;
+    animation: appear 1s ease;
+}
+
+.floating {
+    position: fixed;
+    bottom: -50px;
+    z-index: 1;
+    pointer-events: none;
+    animation: floatUp linear forwards;
+}
+
+.sparkle {
+    color: #ff9dbd;
+    font-size: 20px;
+    position: fixed;
+    pointer-events: none;
+    animation: appear .5s ease;
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    15% { transform: scale(1.2); }
+    30% { transform: scale(1); }
+    45% { transform: scale(1.13); }
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-115vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes appear {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="tag">UMA CONFISSÃO PARA TI ❤️</div>
+
+    <div class="heart">❤️‍🔥</div>
+
+    <h1>A minha perdição favorita</h1>
+
+    <div class="card">
+
+        <p>
+            Mulher... tenho uma coisa para te confessar.
+            <br><br>
+            Não sei exactamente o que fizeste comigo,
+            mas há qualquer coisa em ti que me tira completamente do sério.
+            <br><br>
+            E o pior é que adoro cada segundo disso. 😏
+        </p>
+
+        <button id="start" onclick="startSurprise()">
+            Descobre o que fazes comigo 😈
+        </button>
+
+        <div id="experience" class="hidden">
+
+            <div class="small">CONFISSÕES DE UM HOMEM APAIXONADO</div>
+
+            <div id="message">
+                Estás preparada? 🙈
+            </div>
+
+            <button onclick="nextMessage()">
+                Outra confissão... 🔥
+            </button>
+
+            <div class="small" id="counter">
+                0 CONFISSÕES DESBLOQUEADAS
+            </div>
+
+            <div id="final" class="hidden final">
+
+                <div class="heart">💋</div>
+
+                <h1>Sabes qual é o problema?</h1>
+
+                <p>
+                    É que quanto mais te conheço,
+                    mais te quero.
+                    <br><br>
+                    Quero os teus beijos demorados,
+                    os teus abraços apertados,
+                    os teus olhares provocadores
+                    e aqueles momentos em que o mundo
+                    simplesmente deixa de existir.
+                    <br><br>
+                    Amo-te, minha mulher.
+                    E sim... tu deixas-me completamente doido! 😈❤️‍🔥
+                </p>
+
+                <h1 style="font-size:25px;margin-top:25px">
+                    És a minha perdição favorita. ❤️
+                </h1>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="small">FEITO COM AMOR... E UM POUCO DE MALÍCIA 😏</div>
+
+</div>
+
+<script>
+
+const messages = [
+    "Mulher, tu não tens noção do efeito que provocas em mim. 😮‍💨",
+    "És a minha fraqueza favorita... e não tenho a mínima intenção de mudar isso. 😈",
+    "Tenho saudades dos teus beijos, mas há outras coisas de que tenho ainda mais saudades. 🤭",
+    "Se soubesses metade dos pensamentos que tenho quando olho para ti... 🙈",
+    "Quero-te pertinho, os meus braços à tua volta e o tempo parado. ❤️",
+    "O teu sorriso deixa-me apaixonado. O teu olhar deixa-me sem defesa. 🔥",
+    "Às vezes tento comportar-me, mas depois lembro-me de ti... e complica tudo. 😂",
+    "Não és apenas bonita. És perigosamente irresistível. 💋",
+    "Tenho uma vontade enorme de te beijar até esquecermos o que estávamos a dizer. 😏",
+    "O meu lado romântico é teu. O meu lado atrevido também. 😈",
+    "És a única pessoa capaz de me deixar tão apaixonado e tão sem juízo ao mesmo tempo. ❤️‍🔥",
+    "Se estar maluco por ti é um problema, não quero mesmo ser curado. 🤣"
+];
+
+let index = 0;
+let count = 0;
+
+function startSurprise() {
+    document.getElementById("start").style.display = "none";
+    document.getElementById("experience").classList.remove("hidden");
+
+    nextMessage();
+    hearts(20);
+}
+
+function nextMessage() {
+    const box = document.getElementById("message");
+
+    box.style.opacity = "0";
+
+    setTimeout(() => {
+        box.textContent = messages[index];
+
+        box.style.opacity = "1";
+
+        index = (index + 1) % messages.length;
+        count++;
+
+        document.getElementById("counter").textContent =
+            count + " CONFISSÕES DESBLOQUEADAS ❤️";
+
+        hearts(7);
+
+        if (count === 5) {
+            document.getElementById("final").classList.remove("hidden");
+        }
+
+    }, 250);
+}
+
+function hearts(amount) {
+    const symbols = ["❤️", "💋", "💕", "😈", "🔥"];
+
+    for (let i = 0; i < amount; i++) {
+        const element = document.createElement("div");
+
+        element.className = "floating";
+        element.textContent =
+            symbols[Math.floor(Math.random() * symbols.length)];
+
+        element.style.left = Math.random() * 100 + "vw";
+        element.style.fontSize = (18 + Math.random() * 20) + "px";
+        element.style.animationDuration = (3 + Math.random() * 4) + "s";
+
+        document.body.appendChild(element);
+
+        setTimeout(() => element.remove(), 7500);
+    }
+}
+
+// Efeito de beijo ao tocar no ecrã
+document.addEventListener("click", function(e) {
+
+    if (e.target.tagName === "BUTTON") return;
+
+    const kiss = document.createElement("div");
+
+    kiss.className = "sparkle";
+    kiss.textContent = "💋";
+    kiss.style.left = e.clientX + "px";
+    kiss.style.top = e.clientY + "px";
+
+    document.body.appendChild(kiss);
+
+    setTimeout(() => kiss.remove(), 800);
+});
+
+</script>
+
+</body>
+</html>
